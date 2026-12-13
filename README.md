@@ -1,4 +1,4 @@
-# 👋 Hello World! I'm Maleato
+# 👋 Hello World! I'm Rafael
 
 🎓 **Systems Analysis and Development** student (2nd semester), aspiring software developer.
 
