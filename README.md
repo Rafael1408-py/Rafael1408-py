@@ -45,7 +45,7 @@ public class Rafael extends Piloto {
     private final String unidade        = "EVA-01 — Test Type";
     private final String organizacao    = "NERV HQ, Tokyo-3";
     private final String plugSuit       = "Roxo e verde-neon, obviamente";
-    private       double taxaSincronia  = 41.3; // subindo a cada commit
+    private       double taxaSincronia  = 62.1; // subindo a cada commit
     private       boolean campoAT       = true; // bugs não atravessam
     private       int bateriaInterna    = 5;    // minutos sem o cabo umbilical
 
@@ -110,7 +110,7 @@ public class Rafael extends Piloto {
 | Sistema | Sincronização | Status |
 |---|---|---|
 | ☕ Java | `████████░░` 80% | 🟢 Estável |
-| 🍃 Spring Boot | `██████░░░░` 60% | 🟠 Em calibração |
+| 🍃 Spring Boot | `███████░░░` 70% | 🟠 Em calibração |
 | 🐘 PostgreSQL | `█████░░░░░` 50% | 🟠 Em calibração |
 | 🐳 Docker | `████░░░░░░` 40% | 🟣 Em treinamento |
 | ⚛️ React | `████░░░░░░` 40% | 🟣 Em treinamento |
@@ -132,7 +132,7 @@ public class Rafael extends Piloto {
 
 <div align="center">
 
-<img src=".evangelion-tenor.gif" alt="EVA-01 em silhueta contra o sol vermelho" width="280"/>
+<img src="evangelion-tenor.gif" alt="EVA-01 em silhueta contra o sol vermelho" width="280"/>
 
 <sub>EVA-01 aguardando a próxima ordem da NERV.</sub>
 
@@ -145,9 +145,9 @@ public class Rafael extends Piloto {
 | Anjo | Missão | Status |
 |---|---|---|
 | **Sachiel** | Fundamentos de Java — classes, objetos, arrays e `ArrayList` | ✅ Neutralizado |
-| **Shamshel** | API de tarefas com Spring Boot + JWT + PostgreSQL | ⚔️ Em combate |
-| **Ramiel** | Testes automatizados | 🔒 Aguardando |
-| **Gaghiel** | Containerização com Docker | 🔒 Aguardando |
+| **Shamshel** | API de tarefas com Spring Boot + JWT + PostgreSQL | ✅ Neutralizado |
+| **Gaghiel** | Containerização com Docker | ✅ Neutralizado |
+| **Ramiel** | Testes automatizados | ⚔️ Em combate |
 | **Israfel** | Deploy da primeira API em produção | 🔒 Aguardando |
 | **Zeruel** | Conquistar o **primeiro emprego como dev** | 🎯 Alvo final |
 
@@ -155,7 +155,7 @@ public class Rafael extends Piloto {
 
 <div align="center">
 
-<img src=".eva01.gif" alt="Unidade-01 ativando" width="420"/>
+<img src="eva01.gif" alt="Unidade-01 ativando" width="420"/>
 
 <h3>📬 CANAL DE COMUNICAÇÃO</h3>
 
