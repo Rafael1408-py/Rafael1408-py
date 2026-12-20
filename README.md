@@ -9,7 +9,7 @@
 
 <div align="center">
 
-<img src=".banner-eva01.jpg" alt="Banner da Unidade-01 de Neon Genesis Evangelion" width="100%"/>
+<img src="banner-eva01.jpg" alt="Banner da Unidade-01 de Neon Genesis Evangelion" width="100%"/>
 
 <br/>
 
