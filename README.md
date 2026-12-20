@@ -9,7 +9,7 @@
 
 <div align="center">
 
-<img src="./assets/banner-eva01.jpg" alt="Banner da Unidade-01 de Neon Genesis Evangelion" width="100%"/>
+<img src=".banner-eva01.jpg" alt="Banner da Unidade-01 de Neon Genesis Evangelion" width="100%"/>
 
 <br/>
 
@@ -132,7 +132,7 @@ public class Rafael extends Piloto {
 
 <div align="center">
 
-<img src="./assets/evangelion-tenor.gif" alt="EVA-01 em silhueta contra o sol vermelho" width="280"/>
+<img src=".evangelion-tenor.gif" alt="EVA-01 em silhueta contra o sol vermelho" width="280"/>
 
 <sub>EVA-01 aguardando a próxima ordem da NERV.</sub>
 
@@ -155,7 +155,7 @@ public class Rafael extends Piloto {
 
 <div align="center">
 
-<img src="./assets/eva01.gif" alt="Unidade-01 ativando" width="420"/>
+<img src=".eva01.gif" alt="Unidade-01 ativando" width="420"/>
 
 <h3>📬 CANAL DE COMUNICAÇÃO</h3>
 
