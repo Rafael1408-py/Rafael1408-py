@@ -121,10 +121,10 @@ public class Rafael extends Piloto {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1A0533&title_color=9B5DE5&icon_color=39FF14&text_color=FFFFFF&locale=pt-br" alt="Estatísticas do GitHub"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&bg_color=1A0533&title_color=9B5DE5&text_color=FFFFFF&locale=pt-br" alt="Linguagens mais usadas"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Rafael1408-py&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1A0533&title_color=9B5DE5&icon_color=39FF14&text_color=FFFFFF&locale=pt-br" alt="Estatísticas do GitHub"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafael1408-py&layout=compact&theme=tokyonight&hide_border=true&bg_color=1A0533&title_color=9B5DE5&text_color=FFFFFF&locale=pt-br" alt="Linguagens mais usadas"/>
 
-<img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true&background=1A0533&ring=9B5DE5&fire=39FF14&currStreakLabel=39FF14" alt="Sequência de contribuições no GitHub"/>
+<img src="https://streak-stats.demolab.com?user=Rafael1408-py&theme=tokyonight&hide_border=true&background=1A0533&ring=9B5DE5&fire=39FF14&currStreakLabel=39FF14" alt="Sequência de contribuições no GitHub"/>
 
 </div>
 
